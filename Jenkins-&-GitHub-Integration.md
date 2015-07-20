@@ -34,19 +34,33 @@ both).
 * Create an Application on the Organization level
    * Login with the new technical user to https://github.com/settings/developers and click on
 Register new application.
-   * For the Homepage URL, use the Jenkins URL (http://<Jenkins_host>:<port>/Jenkins)
-   * For the Authorization callback URL, add /securityRealm/finishLogin to the jenkins URL
+   * For the Homepage URL, use the Jenkins URL (`http://<Jenkins_host>:<port>/Jenkins`)
+   * For the Authorization callback URL, add `/securityRealm/finishLogin` to the jenkins URL
    * Click on ****Register Application**
 * Generate new Access Token for Jenkins
-   * Login with the new bot user to https://github.com/settings/applications
+   * Login with the new bot user to `https://github.com/settings/applications`
    * Click on Generate new token
-   * Give it a name and tick the following options: repo, write:repo_hook, gist, user
-   * Copy the token that you created (it will not be visible afterwards…) – you will use it later in this manual.
+   * Give it a name and tick the following options: `repo, write:repo_hook, gist, user`
+   * Copy the token that you created – you will use it later in this manual.
    * Click on Save
 * Enable Jenkins Markup Formatter
-   * Go to Jenkins Security configuration <Jenkins_host>:<port>/Jenkins/configureSecurity/
+   * Go to Jenkins Security configuration `<Jenkins_host>:<port>/Jenkins/configureSecurity/`
    * Change the Markup Formatter to Safe HTML
    * Click on Save
 * Manage Jenkins > configure system > GitHub Pull Request Builder section:
-   * GitHub server api URL: https://api.github.com
+   * GitHub server api URL: `https://api.github.com`
    * Access Token: (add the token from above).
+**Configurations steps:**
+1. Add a webhook to your specific repository. `https://github.com/<ORGANIZATION>/<REPOSITORY>/settings/hooks`
+2. Add webhook:
+* Payload URL: `http://<Jenkins_host>:<port>/Jenkins/github-webhook`
+* Choose `application/x-www-form-urlencoded`
+* Mark “Let me select individual events” and check for Push and Pull Request 
+* Press the Add webhook button.
+2. On Jenkins server – create new project (Freestyle / Maven / Whatever…).
+* Source Code Management: Git
+* Add the repository properties.
+* Name: origin
+* Refspec: `+refs/heads/*:refs/remotes/origin/* +refs/pull/*:refs/remotes/origin/pr/*`
+* Branch Specifier: `${ghprbActualCommit}`
+* For example:
