@@ -24,3 +24,29 @@ both).
 3. On Jenkins server – create new project
   * Source Code Management: Git
   * Add the repository properties. For example:
+  * Under build triggers check “Build when a change is pushed to GitHub”.
+
+
+
+#### Jenkins configurations for PULL REQUEST
+**Prerequisites:**
+* All of the above
+* Create an Application on the Organization level
+   * Login with the new technical user to https://github.com/settings/developers and click on
+Register new application.
+   * For the Homepage URL, use the Jenkins URL (http://<Jenkins_host>:<port>/Jenkins)
+   * For the Authorization callback URL, add /securityRealm/finishLogin to the jenkins URL
+   * Click on ****Register Application**
+* Generate new Access Token for Jenkins
+   * Login with the new bot user to https://github.com/settings/applications
+   * Click on Generate new token
+   * Give it a name and tick the following options: repo, write:repo_hook, gist, user
+   * Copy the token that you created (it will not be visible afterwards…) – you will use it later in this manual.
+   * Click on Save
+* Enable Jenkins Markup Formatter
+   * Go to Jenkins Security configuration <Jenkins_host>:<port>/Jenkins/configureSecurity/
+   * Change the Markup Formatter to Safe HTML
+   * Click on Save
+* Manage Jenkins > configure system > GitHub Pull Request Builder section:
+   * GitHub server api URL: https://api.github.com
+   * Access Token: (add the token from above).
