@@ -16,7 +16,7 @@
 #### Jenkins configurations for MERGE REQUEST (direct push to master)
 1. Add a webhook to your specific repository. `https://github.com/<ORG>/<REPO>/settings/hooks`
 2. Add webhook:
-  * Payload URL: `http://<Jenkins_host>:<port>/Jenkins/github-webhook`. For example: `http://your_jenkins_server:9090/github-webhook/`
+  * Payload URL: `http://<Jenkins_host>:<port>/Jenkins/github-webhook`
   * Choose application/x-www-form-urlencoded
   * Mark “Let me select individual events” and check for Push and Pull Request. (Pull request is not relevant but most likely you will use
 both).
