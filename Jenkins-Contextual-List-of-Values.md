@@ -12,6 +12,7 @@ Here is how:
 Wiki about this plugin is [here](https://github.com/biouno/uno-choice-plugin/wiki/Uno-Choice-Cascade-Dynamic-Choice-Parameter)
 
 Now on any job that you want to use this do as follows:
+
 1. Add a Choice Parameter (as you see in the attached image) this parameter have to be BEFORE the next one. The name of it is important. in the attached example it is BRANCH
 2. Add a Uno-Choice Cascade Dynamic Choice Parameter and give it a name
 3. Copy the following text into it and change the suffix of the job name to match your needs... (see attached example)<br>
@@ -22,6 +23,6 @@ Now on any job that you want to use this do as follows:
 `   branch=binding.variables.get('BRANCH')`<br>
 `   AbstractProject<?, ?> otherJob = Jenkins.getInstance().getItemByFullName(branch + "-SUFFIX_OF_THE_JOBS",    AbstractProject.class)`<br>
 `   RunList<?> builds = otherJob.getBuilds().overThresholdOnly(Result.SUCCESS)`<br>
-`   def list = builds.limit(10).collect { it.number }``<br>
+`   def list = builds.limit(10).collect { it.number }`<br>
 4. For the Referenced parameters put the name of the parameter that you created before (i.e. BRANCH)
 That is it, now it will work :)
