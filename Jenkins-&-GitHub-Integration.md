@@ -1,4 +1,4 @@
-#### Prerequisites (for both MERGE and PULL requests configurations) :
+#### Prerequisites (for both MERGE and PULL requests configurations):
 * **IMPORTANT:** Jenkins server installed with port that it’s not “80”.
 * Installed plugins:
   * Github OAuth Plugin
