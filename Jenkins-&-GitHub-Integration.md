@@ -24,6 +24,7 @@ both).
 3. On Jenkins server – create new project
   * Source Code Management: Git
   * Add the repository properties. For example:
+![directPush](https://github.com/doronshai/DonkeyBites/blob/master/Wiki/GithubConfigurationCapture2.PNG)
   * Under build triggers check “Build when a change is pushed to GitHub”.
 
 
@@ -68,5 +69,6 @@ Register new application.
    * Refspec: `+refs/heads/*:refs/remotes/origin/* +refs/pull/*:refs/remotes/origin/pr/*`
    * Branch Specifier: `${ghprbActualCommit}`
    * For example:
+![pullRequest](https://github.com/doronshai/DonkeyBites/blob/master/Wiki/GithubConfigurationCapture.PNG)
    * Under build triggers check “GitHub Pull Request Builder” and check for “Use github hooks for build triggering”
    * Open “Advanced” and check for `Build every pull request automatically without asking (Dangerous!)`
