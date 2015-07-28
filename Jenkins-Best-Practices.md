@@ -1,0 +1,1 @@
+[Jenkins performance hints](http://soldering-iron.blogspot.co.uk/2014/01/jenkins-performance-hints.html#id.r3893vc7nkcq )
