@@ -6,5 +6,5 @@
 [Jenkins Groovy Scripts](https://github.com/eciramella/Jenkins-Groovy-Scripts)<br>
 [Useful Jenkins Groovy Scripts](https://gist.github.com/martyngigg/887d01ab6f04ea5541ae)<br>
 [Monitoring Scripts](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring+Scripts)<br>
-<br>
+[Display Information About Nodes](https://wiki.jenkins-ci.ohttps://wiki.jenkins-ci.org/display/JENKINS/Display+Information+About+Nodesrg/display/JENKINS/Display+Information+About+Nodes)<br>
 <br>
