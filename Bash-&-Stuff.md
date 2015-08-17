@@ -1,0 +1,36 @@
+vim /etc/sysconfig/network
+Change to your hostname: 
+HOSTNAME=jenkins-playground.df.alucloud.local
+
+touch /opt/dev/ns-update.sh
+chmod +x /opt/dev/ns-update.sh
+echo "#!/bin/bash" >> /opt/dev/ns-update.sh
+echo "IP=\`/sbin/ifconfig eth0 | grep 'inet addr:' | cut -d: -f2 | awk '{ print \$1}'\`" >> /opt/dev/ns-update.sh
+echo "LAST_QUADRANT=\`/sbin/ifconfig eth0 | grep 'inet addr:' | cut -d: -f2 | awk '{ print \$1}' | cut -d. -f4\`" >> /opt/dev/ns-update.sh
+echo "echo \"server 135.248.16.241" >> /opt/dev/ns-update.sh
+echo "update add \$HOSTNAME 3600 A \$IP" >> /opt/dev/ns-update.sh
+echo "send" >> /opt/dev/ns-update.sh
+echo "zone 18.248.135.in-addr.arpa" >> /opt/dev/ns-update.sh
+echo "update add \$LAST_QUADRANT.18.248.135.in-addr.arpa. 86400 IN PTR \$HOSTNAME" >> /opt/dev/ns-update.sh
+echo "send" >> /opt/dev/ns-update.sh
+echo "quit" >> /opt/dev/ns-update.sh
+echo "\" | nsupdate" >> /opt/dev/ns-update.sh
+crontab -l | { cat; echo '*/20 * * * * /opt/dev/ns-update.sh'; } | crontab -
+
+Log out and in and verify that hostname has changed.
+Then run /opt/dev/ns-update.sh
+
+To format your attached storage: 
+
+fdisk /dev/vdb
+N
+P
+1
+enter
+enter
+W
+
+mkfs.ext4 /dev/vdb1
+
+Create the directory to mount on and the following entry to /etc/fstab:
+/dev/vdb1                    /workspace          ext4    defaults        0 0
