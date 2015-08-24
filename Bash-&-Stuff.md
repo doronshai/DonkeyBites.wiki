@@ -1,3 +1,8 @@
+## GREP GUIDE > 
+http://www.thegeekstuff.com/2011/10/grep-or-and-not-operators/
+
+
+## Format new storage Device
 vim /etc/sysconfig/network
 Change to your hostname: 
 HOSTNAME=jenkins-playground.df.alucloud.local
