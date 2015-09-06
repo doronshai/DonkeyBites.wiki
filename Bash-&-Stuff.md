@@ -1,6 +1,8 @@
 ## GREP GUIDE > 
 http://www.thegeekstuff.com/2011/10/grep-or-and-not-operators/
 
+## BASH-PARAMETERS > 
+http://www.ibm.com/developerworks/library/l-bash-parameters/
 
 ## Format new storage Device
 vim /etc/sysconfig/network
