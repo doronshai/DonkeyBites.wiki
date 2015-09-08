@@ -1,5 +1,6 @@
 [Gerrit with Jenkins: installation and configuration](http://dachary.org/?p=1716) <br>
 [Migrate a remote Git repository to a new Gerrit project](http://stackoverflow.com/questions/26161390/migrate-a-remote-git-repository-to-a-new-gerrit-project)  <br>
+[Migrating a Gerrit project into a different instance of Gerrit](http://stackoverflow.com/questions/17850483/migrating-a-gerrit-project-into-a-different-instance-of-gerrit) <br>
 
 ## Add new user to Gerrit
 `ssh-keygen -t rsa -C "alu_watcher@test.com"`
