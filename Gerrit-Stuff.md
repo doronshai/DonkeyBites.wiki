@@ -1,0 +1,2 @@
+[Gerrit with Jenkins: installation and configuration](http://dachary.org/?p=1716) <br>
+[Migrate a remote Git repository to a new Gerrit project](http://stackoverflow.com/questions/26161390/migrate-a-remote-git-repository-to-a-new-gerrit-project)  <br>
