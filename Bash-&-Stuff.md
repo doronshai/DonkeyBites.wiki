@@ -1,3 +1,6 @@
+### USEFULL COMMANDS
+yum whatprovides */ldapsearch
+
 ## GREP GUIDE > 
 http://www.thegeekstuff.com/2011/10/grep-or-and-not-operators/
 
