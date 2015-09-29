@@ -1,6 +1,9 @@
 ### USEFULL COMMANDS
 `yum whatprovides */ldapsearch`
 
+## SSH GUIDE >
+http://alblue.bandlem.com/2005/08/howto-ssh-logins-using-keys.html
+
 ## GREP GUIDE > 
 http://www.thegeekstuff.com/2011/10/grep-or-and-not-operators/
 
