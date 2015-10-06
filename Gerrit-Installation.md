@@ -135,3 +135,4 @@ Add the required fields of LDAP to the gerrit.config: (the password is stored un
 [Migrate a remote Git repository to a new Gerrit project](http://stackoverflow.com/questions/26161390/migrate-a-remote-git-repository-to-a-new-gerrit-project)  <br>
 [Migrating a Gerrit project into a different instance of Gerrit](http://stackoverflow.com/questions/17850483/migrating-a-gerrit-project-into-a-different-instance-of-gerrit) <br>
 [gerrit with jenkins : installation and configuration](http://dachary.org/?p=1716) <br>
+[Gerrit Admin Console](https://gerrit-review.googlesource.com/#/admin/projects/plugins/admin-console)
