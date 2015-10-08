@@ -149,6 +149,8 @@ download the binary jar package *download-commands* plugin from [here](gerritcod
 
 put this jar file under the *plugin* folder
 
+If you still do not see these commands in the UI - Clean the cache and it will solve it
+
 ## Others
 [Gerrit with Jenkins: installation and configuration](http://dachary.org/?p=1716) <br>
 [Migrate a remote Git repository to a new Gerrit project](http://stackoverflow.com/questions/26161390/migrate-a-remote-git-repository-to-a-new-gerrit-project)  <br>
