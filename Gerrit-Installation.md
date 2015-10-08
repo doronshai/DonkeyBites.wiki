@@ -129,6 +129,25 @@ Add the required fields of LDAP to the gerrit.config: (the password is stored un
 
       tail -f /opt/gerrit2/logs/error_log
 
+##### Download, configure and Enable the download commands plugin
+
+open gerrit.config  and add these lines
+
+      [download]
+        command = checkout
+        command = cherry_pick
+        command = pull
+        command = format_patch
+        command = repo_download
+        scheme = ssh
+        scheme = http
+        scheme = anon_http
+        scheme = anon_git
+        scheme = repo_download
+download the binary jar package *download-commands* plugin from [here](gerritcodereview-plugins/plugins/master/download-commands/download-commands.jar) (Binaries of more plugins are listed [here]
+(http://gerritcodereview-plugins.storage.googleapis.com/index.html)
+
+put this jar file under the *plugin* folder
 
 ## Others
 [Gerrit with Jenkins: installation and configuration](http://dachary.org/?p=1716) <br>
