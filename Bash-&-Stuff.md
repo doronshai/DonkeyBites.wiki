@@ -47,3 +47,22 @@ mkfs.ext4 /dev/vdb1
 
 Create the directory to mount on and the following entry to /etc/fstab:
 /dev/vdb1                    /workspace          ext4    defaults        0 0
+
+
+
+
+## Loop in Jenkins using Bash
+    set +xe
+    cd run/ant-deploy
+    COUNT=1
+    i=0
+    while [[ $i -lt $MAX_RETRY && $COUNT -gt 0 ]]; do
+        echo -e "\n\n\n"
+        echo "Retry count: ${i}"
+        echo "-----------------"
+
+        ACTION HERE
+
+        i=$((i+1))
+        sleep 10s
+    done
