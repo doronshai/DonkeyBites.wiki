@@ -44,7 +44,9 @@ The config file (/root/.ssh/config) defines the settings about which id_rsa file
             identityfile ~/.ssh/id_rsa_doron
             port 29418
 
-2.	Execute this command
+## Execute commands on Gerrit
+
+1.	Execute this command
  
         `ssh dev-gerrit.domain.local gerrit …`
 
