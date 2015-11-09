@@ -1,3 +1,5 @@
+## GERRIT STUFF
+http://ctf-dev-environment-vagrant.s3.amazonaws.com/Gerrit-Performance-Tuning-Cheat-Sheet.pdf
 ### USEFULL COMMANDS
 `yum whatprovides */ldapsearch`
 
