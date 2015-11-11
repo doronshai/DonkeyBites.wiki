@@ -1,3 +1,33 @@
+## CHANGE Old Commit Name and Email
+git filter-branch -f --env-filter '
+        an="$GIT_AUTHOR_NAME"
+        am="$GIT_AUTHOR_EMAIL"
+        cn="$GIT_COMMITTER_NAME"
+        cm="$GIT_COMMITTER_EMAIL"
+
+        if [[ "$GIT_COMMITTER_EMAIL" = jacks* ]]
+        then
+            cn="Jack Slingerland"
+            cm="jacks@teamddm.com"
+            an="Jack Slingerland"
+            am="jacks@teamddm.com"
+
+        fi
+
+        if [[ "$GIT_AUTHOR_EMAIL" = jacks* ]]
+        then
+            cn="Jack Slingerland"
+            cm="jacks@teamddm.com"
+            an="Jack Slingerland"
+            am="jacks@teamddm.com"
+        fi
+
+        export GIT_AUTHOR_NAME="$an"
+        export GIT_AUTHOR_EMAIL="$am"
+        export GIT_COMMITTER_NAME="$cn"
+        export GIT_COMMITTER_EMAIL="$cm"'
+ -- --all
+
 ## GERRIT STUFF
 http://ctf-dev-environment-vagrant.s3.amazonaws.com/Gerrit-Performance-Tuning-Cheat-Sheet.pdf
 ### USEFULL COMMANDS
