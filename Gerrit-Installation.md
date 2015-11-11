@@ -113,7 +113,7 @@ Add the required fields of LDAP to the gerrit.config: (the password is stored un
       accountBase = dc=company,dc=local
       groupBase = ou=Groups,dc=company,dc=local
       referral = follow
-      groupPattern = (&(objectClass=group)(member=${distinguishedName}))
+      groupMemberPattern = (&(objectClass=group)(member=${dn}))
       accountFullName = cn
       accountMemberField = memberOf
       accountEmailAddress = mail
