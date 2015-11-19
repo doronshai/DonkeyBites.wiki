@@ -98,3 +98,5 @@ Create the directory to mount on and the following entry to /etc/fstab:
         i=$((i+1))
         sleep 10s
     done
+## Set UI for ubuntu
+   http://stackoverflow.com/questions/25657596/how-to-set-up-gui-on-amazon-ec2-ubuntu-server
