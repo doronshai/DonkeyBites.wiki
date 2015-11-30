@@ -41,7 +41,7 @@ Register new application.
    * For the Authorization callback URL, add `/securityRealm/finishLogin` to the jenkins URL
    * Click on ****Register Application**
 3. Generate new Access Token for Jenkins
-   * Login with the new bot user to `https://github.com/settings/applications`
+   * Login with the new bot user to `https://github.com/settings/tokens`
    * Click on Generate new token
    * Give it a name and tick the following options: `repo, write:repo_hook, gist, user`
    * Copy the token that you created – you will use it later in this manual.
