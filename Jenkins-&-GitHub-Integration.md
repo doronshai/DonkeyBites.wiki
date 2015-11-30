@@ -1,3 +1,5 @@
+Cool Guide - http://fourword.fourkitchens.com/article/trigger-jenkins-builds-pushing-github
+
 #### Prerequisites (for both MERGE and PULL requests configurations):
 * **IMPORTANT:** Jenkins server installed with port that it’s not “80”.
 * Installed plugins:
