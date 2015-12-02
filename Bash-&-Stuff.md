@@ -100,3 +100,6 @@ Create the directory to mount on and the following entry to /etc/fstab:
     done
 ## Set UI for ubuntu
    http://stackoverflow.com/questions/25657596/how-to-set-up-gui-on-amazon-ec2-ubuntu-server
+
+## Nohup
+   http://linux.101hacks.com/unix/nohup-command/
