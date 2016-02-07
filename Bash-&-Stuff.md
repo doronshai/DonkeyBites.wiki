@@ -1,6 +1,9 @@
 ## SSH BASICS
 [https://www.digitalocean.com/community/tutorials/how-to-configure-ssh-key-based-authentication-on-a-linux-server](https://www.digitalocean.com/community/tutorials/how-to-configure-ssh-key-based-authentication-on-a-linux-server)
 
+## ADD USER TO SUDOERS WITHOUT PASSWORD
+    sudo echo "$USER ALL=(ALL) NOPASSWD:ALL" | sudo tee -a /etc/sudoers
+
 ## CHANGE Old Commit Name and Email
     git filter-branch -f --env-filter '
             an="$GIT_AUTHOR_NAME"
