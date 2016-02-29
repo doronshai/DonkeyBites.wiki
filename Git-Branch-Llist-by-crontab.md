@@ -1,3 +1,9 @@
+Use extended Choice parameter:
+- use "Choose Source for Value" and fill the Property File & Property Key
+- Choose defualt value
+
+In the system that run this script (mostly Jenkins master) git clone the repo to somewhere... put the script below in it's root
+
 `#!/usr/bin/env bash`
 
 `prefix="origin\/"`
