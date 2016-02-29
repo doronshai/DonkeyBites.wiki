@@ -1,7 +1,7 @@
 Install the dynamic choice parameter and then set a job to use this plugin for parameters
 
-   def gitURL = "git@GIT:Team/REPO.git"
-   def command = "git ls-remote -h $gitURL"
+def gitURL = "git@GIT:Team/REPO.git"
+def command = "git ls-remote -h $gitURL"
 
 def proc = command.execute()
 proc.waitFor()
