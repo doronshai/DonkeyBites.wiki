@@ -9,3 +9,5 @@ LDAP - [lots of info](https://wiki.jenkins-ci.org/display/JENKINS/LDAP+Plugin)
 [Monitoring Scripts](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring+Scripts)<br>
 [Display Information About Nodes](https://wiki.jenkins-ci.ohttps://wiki.jenkins-ci.org/display/JENKINS/Display+Information+About+Nodesrg/display/JENKINS/Display+Information+About+Nodes)<br>
 <br>
+[Git Branch List using Cron & Bash](https://github.com/doronshai/DonkeyBites/wiki/Git-Branch-Llist-by-crontab)<br>
+[Git Branch List using Groovy](https://github.com/doronshai/DonkeyBites/wiki/Git-Branch-List-by-groovy)<br>
