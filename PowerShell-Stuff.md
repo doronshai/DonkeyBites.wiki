@@ -1,4 +1,4 @@
-**Remove Element from XML File wuing PowerShell**
+**Remove Element from XML File using PowerShell**
 
     #Set file path
     $File = 'C:\Jenkins\workspace\DS_Build_Component\ThisFile.xml'
@@ -11,3 +11,7 @@
 
     #Save file
     $xml.Save($File)
+
+**How to handle CLI Arguments**
+
+[This post](http://stackoverflow.com/questions/2157554/how-to-handle-command-line-arguments-in-powershell)
