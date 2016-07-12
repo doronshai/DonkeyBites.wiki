@@ -18,6 +18,6 @@
 
 **Set Variables as Escaped String**
 
-$DeployFolderUNC = "\\$env:COMPUTERNAME\MC_Deployment\$env:JOB_NAME\$ENV:BUILD_ID"
-$EscapedDeployFolderUNC = [string]::Format("{0}",$DeployFolderUNC.Replace('\','\\'))
-$MCdeployFolderUNC = "MCdeployFolderUNC=$EscapedDeployFolderUNC"
+    $DeployFolderUNC = "\\$env:COMPUTERNAME\MC_Deployment\$env:JOB_NAME\$ENV:BUILD_ID"
+    $EscapedDeployFolderUNC = [string]::Format("{0}",$DeployFolderUNC.Replace('\','\\'))
+    $MCdeployFolderUNC = "MCdeployFolderUNC=$EscapedDeployFolderUNC"
