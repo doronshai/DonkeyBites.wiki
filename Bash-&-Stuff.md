@@ -108,6 +108,15 @@ Create the directory to mount on and the following entry to /etc/fstab:
         i=$((i+1))
         sleep 10s
     done
+
+## Get missing Deps
+
+    sudo /usr/bin/apt-get install -y dpkg-dev devscripts
+    missing_deps="`dpkg-checkbuilddeps debian/control 2>&1 | sed 's/^.*: *//' | sed 's/(.*)//g'`"
+    if [ -n "${missing_deps}" ]; then
+        sudo /usr/bin/apt-get install -y ${missing_deps}
+    fi
+
 ## Set UI for ubuntu
    http://stackoverflow.com/questions/25657596/how-to-set-up-gui-on-amazon-ec2-ubuntu-server
 
