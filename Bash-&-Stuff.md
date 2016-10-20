@@ -117,6 +117,19 @@ Create the directory to mount on and the following entry to /etc/fstab:
         sudo /usr/bin/apt-get install -y ${missing_deps}
     fi
 
+## Get Disterbution
+
+    version=${BUILD_VERSION}-${BUILD_NUMBER}
+    if [ -f /etc/redhat-release ]; then
+        export DISTRIBUTION="rhel`lsb_release -r -s | sed 's/\..*$//'`"
+        ARCHITECTURE=`uname -p`
+        MAKEFLAGS="VERSION=${version}"
+    else
+        export DISTRIBUTION="`lsb_release -c -s`"
+        ARCHITECTURE=`dpkg-architecture -qDEB_HOST_ARCH`
+        ./dev_scripts/mkversion.sh ${DISTRIBUTION}
+    fi
+
 ## Set UI for ubuntu
    http://stackoverflow.com/questions/25657596/how-to-set-up-gui-on-amazon-ec2-ubuntu-server
 
