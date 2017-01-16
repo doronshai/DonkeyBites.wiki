@@ -1,1 +1,1 @@
-Jenkins.instance.getItemByFullName('JobName').builds.findAll { it.number >= 10 && it.number =< 1717 }.each { it.delete() }
+    Jenkins.instance.getItemByFullName('jobName').builds.findAll { it.number > 1 && it.number < 100 }.each { it.delete() }
