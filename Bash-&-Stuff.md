@@ -5,6 +5,11 @@
 ## SSH BASICS
 [https://www.digitalocean.com/community/tutorials/how-to-configure-ssh-key-based-authentication-on-a-linux-server](https://www.digitalocean.com/community/tutorials/how-to-configure-ssh-key-based-authentication-on-a-linux-server)
 
+# MASS Bash Operations
+find . -maxdepth 1 -name "*test*.rpm" -delete
+find . -maxdepth 1 -name "*test*.tar" -exec cp "{}" ../../../../ \;
+
+
 ## ADD USER TO SUDOERS WITHOUT PASSWORD
     sudo echo "$USER ALL=(ALL) NOPASSWD:ALL" | sudo tee -a /etc/sudoers
 
