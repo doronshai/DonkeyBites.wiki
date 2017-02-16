@@ -22,5 +22,5 @@
         sudo docker rmi $(sudo docker images -f "dangling=true" -q) # add a call to prune once we switch to docker 1.13
       fi
     else
-  echo "======= AMOUNT OF IMAGES ($BRANCH_TYPE) IS OK ( $TOTAL_IMAGES ) ======="
-fi
+      echo "======= AMOUNT OF IMAGES ($BRANCH_TYPE) IS OK ( $TOTAL_IMAGES ) ======="
+    fi
