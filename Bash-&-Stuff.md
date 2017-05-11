@@ -1,3 +1,8 @@
+## REMOVE ALL VARIABLES WITH STRING
+
+`unset $(env | grep proxy |awk -F'=' '{print }')`
+
+
 ## BASH CONDITIONALS
 
 [http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html)
