@@ -1,3 +1,7 @@
+## SORT BIGEST FOLDERS
+`sudo du -ah /home --max-depth 1 | sort -n -r`
+
+
 ## REMOVE ALL VARIABLES WITH STRING
 
 `unset $(env | grep proxy |awk -F'=' '{print }')`
